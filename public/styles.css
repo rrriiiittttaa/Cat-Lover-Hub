@@ -1,0 +1,501 @@
+/* ========================================
+   CSS Reset and Base Styles
+   ======================================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+    font-size: 1rem;
+}
+
+/* ========================================
+   Header Styles
+   ======================================== */
+.site-header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    text-decoration: none;
+    font-size: 1.5rem;
+    text-align: center;
+
+    color: #d0d8e1;
+}
+
+.logo {
+    height: 3.5rem;
+    width: auto;
+}
+
+/* ========================================
+   Navigation - Horizontal with Dropdowns
+   ======================================== */
+.main-nav {
+    position: relative;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-button {
+    background-color: #34495e;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s;
+
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-button:hover,
+.nav-button:focus {
+    background-color: #7188a3;
+    outline: 0.125rem solid #7188a3;
+    outline-offset: 0.125rem;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    list-style: none;
+    min-width: 12rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    border-radius: 0.25rem;
+    margin-top: 0.5rem;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-0.625rem);
+    transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+    z-index: 1000;
+}
+
+.nav-item:hover .dropdown-menu,
+.nav-item:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li {
+    border-bottom: 0.0625rem solid #ecf0f1;
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 0.75rem 1rem;
+    color: #2c3e50;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus {
+    background-color: #ecf0f1;
+    outline: 0.125rem solid #3498db;
+    outline-offset: -0.125rem;
+}
+
+/* ========================================
+   Main Content - 12 Column Grid
+   ======================================== */
+.main-content {
+    max-width: 75rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem;
+}
+
+.main-content>h1 {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.home-logo {
+    height: 2.5rem;
+    width: auto;
+}
+
+/* ========================================
+   Sections Using 12 Column Grid
+   ======================================== */
+.featured-cats,
+.cat-care {
+    grid-column: 1 / -1;
+}
+
+.featured-cats h2,
+.cat-care h2 {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem;
+}
+
+/* Mobile: All cards full width */
+.cards-three .card,
+.cards-four .card {
+    grid-column: span 12;
+}
+
+/* ========================================
+   Card Styles with Box Shadow
+   ======================================== */
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 0.0625rem solid #e0e0e0;
+}
+
+.card:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+    color: #2c3e50;
+    margin-bottom: 0.75rem;
+    font-size: 1.25rem;
+}
+
+.card p {
+    margin-bottom: 1rem;
+    line-height: 1.8;
+}
+
+.card-link {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 0.625rem 1.25rem;
+    text-decoration: none;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.card-link:hover,
+.card-link:focus {
+    background-color: #2980b9;
+    outline: 0.125rem solid #3498db;
+    outline-offset: 0.125rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.15);
+}
+
+/* Card Background Colors - Visual Distinction */
+.card-persian {
+    background-color: #fff3e0;
+    border-left: 0.25rem solid #ff9800;
+}
+
+.card-siamese {
+    background-color: #e3f2fd;
+    border-left: 0.25rem solid #2196f3;
+}
+
+.card-maine-coon {
+    background-color: #f3e5f5;
+    border-left: 0.25rem solid #9c27b0;
+}
+
+.card-nutrition {
+    background-color: #e8f5e9;
+    border-left: 0.25rem solid #4caf50;
+}
+
+.card-grooming {
+    background-color: #fff9c4;
+    border-left: 0.25rem solid #ffc107;
+}
+
+.card-health {
+    background-color: #fce4ec;
+    border-left: 0.25rem solid #e91e63;
+}
+
+.card-behavior {
+    background-color: #e0f2f1;
+    border-left: 0.25rem solid #009688;
+}
+
+/* ========================================
+   About Page Content
+   ======================================== */
+.about-content {
+    grid-column: 1 / -1;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.about-content p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.about-content h2 {
+    margin-bottom: 1.5rem;
+}
+
+
+
+/* ========================================
+   Form Styles - 1 Column Layout (Vertical)
+   ======================================== */
+.registration-form {
+    grid-column: 1 / -1;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.required {
+    color: #e74c3c;
+    font-weight: 400;
+    font-size: 0.875rem;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 0.125rem solid #bdc3c7;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 0.1875rem rgba(52, 152, 219, 0.2);
+}
+
+/* Checkbox Group - 2 Column Layout (field before label) */
+.checkbox-group {
+    border: 0.125rem solid #bdc3c7;
+    padding: 1rem;
+    border-radius: 0.25rem;
+}
+
+.checkbox-group legend {
+    font-weight: 600;
+    color: #2c3e50;
+    padding: 0 0.5rem;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"]:focus {
+    outline: 0.125rem solid #3498db;
+    outline-offset: 0.125rem;
+}
+
+.checkbox-item label {
+    margin-bottom: 0;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.submit-button {
+    background-color: #27ae60;
+    color: white;
+    padding: 0.875rem 2rem;
+    border: none;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+}
+
+.submit-button:hover,
+.submit-button:focus {
+    background-color: #229954;
+    outline: 0.125rem solid #3498db;
+    outline-offset: 0.125rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   Footer Styles
+   ======================================== */
+.site-footer {
+    background-color: #34495e;
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    margin-top: 3rem;
+    margin-bottom: 0;
+    box-shadow: 0 -0.125rem 0.25rem rgba(0, 0, 0, 0.1);
+}
+
+.site-footer p {
+    margin-bottom: 0.5rem;
+    line-height: 1.8;
+}
+
+.site-footer a {
+    color: #ecf0f1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+    color: #3498db;
+    text-decoration: underline;
+    outline: 0.125rem solid #3498db;
+    outline-offset: 0.125rem;
+}
+
+/* ========================================
+   Responsive - Adaptive Breakpoint at 48rem
+   ======================================== */
+
+/* Tablet and Desktop: 50rem = 800px */
+@media (min-width: 48rem) {
+
+    /* Three cards: 4 columns each (4+4+4=12) */
+    .cards-three .card {
+        grid-column: span 4;
+    }
+
+    /* Four cards: 3 columns each (3+3+3+3=12) */
+    .cards-four .card {
+        grid-column: span 3;
+    }
+
+    /* About content centered */
+    .about-content {
+        grid-column: 2 / 12;
+    }
+
+    /* Form centered */
+    .registration-form {
+        grid-column: 3 / 11;
+    }
+}
+
+/* Mobile Specific Styles */
+@media (max-width: 47.9375rem) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-button {
+        width: 100%;
+    }
+
+    .dropdown-menu {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        margin-top: 0.5rem;
+        display: none;
+    }
+
+    .nav-item:hover .dropdown-menu,
+    .nav-item:focus-within .dropdown-menu {
+        display: block;
+    }
+}
+

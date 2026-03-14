@@ -1,0 +1,83 @@
+
+1. index.html page (Home Page)
+
+(1) logo-link class of cat image : 
+--- > the url I downloaded from an external source : 
+https://unsplash.com/photos/brown-tabby-cat-on-white-stairs-mJaD10XeD7w
+--- > filename it is in your project repo : 
+images/cat.jpg
+
+(2)nav-button class of menu icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:menu:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e
+--- > filename it is in your project repo : 
+images/menu.png
+
+
+(3)nav-button class of External Link icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:open_in_new:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e
+--- > filename it is in your project repo : 
+images/external.png
+
+(4)main-content class of home icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:home:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e&icon.query=home
+--- > filename it is in your project repo : 
+images/home.png
+
+-----====================-------
+2.about.html page (About Page)
+
+(1) logo-link class of cat image : 
+--- > the url I downloaded from an external source : 
+https://unsplash.com/photos/brown-tabby-cat-on-white-stairs-mJaD10XeD7w
+--- > filename it is in your project repo : 
+images/cat.jpg
+
+(2)nav-button class of menu icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:menu:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e
+--- > filename it is in your project repo : 
+images/menu.png
+
+
+(3)nav-button class of External Link icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:open_in_new:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e
+--- > filename it is in your project repo : 
+images/external.png
+
+(4)main-content class of about page icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:tooltip_2:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e&icon.query=about
+--- > filename it is in your project repo : 
+images/about.png
+-----====================-------
+3. register.html(Register Page)
+(1) logo-link class of cat image : 
+--- > the url I downloaded from an external source : 
+https://unsplash.com/photos/brown-tabby-cat-on-white-stairs-mJaD10XeD7w
+--- > filename it is in your project repo : 
+images/cat.jpg
+
+(2)nav-button class of menu icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:menu:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e
+--- > filename it is in your project repo : 
+images/menu.png
+
+
+(3)nav-button class of External Link icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:open_in_new:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e
+--- > filename it is in your project repo : 
+images/external.png
+
+(4)main-content class of register page icon:
+--- > the url I downloaded from an external source : 
+https://fonts.google.com/icons?selected=Material+Symbols+Outlined:app_registration:FILL@0;wght@400;GRAD@0;opsz@48&icon.size=44&icon.color=%2334495e&icon.query=register
+--- > filename it is in your project repo : 
+images/registration.png
+
+<NOTE> Each page subtitle(1)-(4) use same external link sources and icon 

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Lovers Hub - Register</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a href="index.html" class="logo-link">
+                <img src="images/cat.jpg" alt="Cat Lovers Hub logo featuring a cute orange tabby cat" class="logo">
+                <span>Cat Lovers Hub</span>
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item has-dropdown">
+                        <button class="nav-button" aria-expanded="false">
+                            <img src="images/menu.png" alt="" class="menu-icon">
+                            Menu
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="register.html">Register</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <button class="nav-button" aria-expanded="false">
+                            <img src="images/external.png" alt="" class="external-icon">
+                            External Links
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://en.wikipedia.org/wiki/Cat" target="_blank" rel="noopener">Cat Wikipedia</a></li>
+                            <li><a href="https://www.aspca.org/pet-care/cat-care" target="_blank" rel="noopener">ASPCA Cat Care</a></li>
+                            <li><a href="https://www.alleycat.org/" target="_blank" rel="noopener">Alley Cat Allies</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h1>
+            <img src="images/registration.png" alt="Cat Lovers Hub Registration logo" class="registration-logo">
+            Cat Lovers Hub - Registration
+        </h1>
+        
+        <form class="registration-form" method="POST" action="/register">
+            <div class="form-group">
+                <label for="name">Name <span class="required">* (Required)</span></label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email <span class="required">* (Required)</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="favorite-breed">Favorite Cat Breed <span class="required">* (Required)</span></label>
+                <select id="favorite-breed" name="favorite-breed" required>
+                    <option value="">Select a breed...</option>
+                    <option value="persian">Persian</option>
+                    <option value="siamese">Siamese</option>
+                    <option value="maine-coon">Maine Coon</option>
+                    <option value="bengal">Bengal</option>
+                    <option value="ragdoll">Ragdoll</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group checkbox-item">
+                <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                <label for="newsletter">Subscribe to our cat newsletter</label>
+            </div>
+            
+            <button type="submit" class="submit-button">Register</button>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Cat Lovers Hub. All rights reserved.</p>
+        <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+    </footer>
+</body>
+</html>
